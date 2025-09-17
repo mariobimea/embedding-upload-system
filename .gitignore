@@ -1,0 +1,26 @@
+# Large embedding files (too big for GitHub)
+*.pkl
+*.json
+embeddings_*
+
+# Environment files with sensitive data
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+
+# Claude Code files
+.claude/
+
+# Test files and temporary data
+test_*
+data/
+
+# OS files
+.DS_Store
