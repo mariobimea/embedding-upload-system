@@ -1,7 +1,7 @@
-# Large embedding files (too big for GitHub)
-*.pkl
+# Large JSON files (original data)
 *.json
-embeddings_*
+
+# Git LFS will handle PKL files automatically
 
 # Environment files with sensitive data
 .env
